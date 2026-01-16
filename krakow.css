@@ -1,0 +1,28 @@
+thead{
+    background-color: darkgreen;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+table{
+    border: 5px solid black;
+    border-collapse: collapse;
+    color: gold;
+}
+
+th:nth-child(1),
+td:nth-child(1) {
+  width: 25%; 
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+  width: 40%; 
+}
+
+td:hover{
+    background-color: red;
+}
