@@ -1,0 +1,41 @@
+/* Podstawowy styl kontenera */
+.container {
+    display: flex; /* Używamy Flexboxa */
+    justify-content: space-around; /* Rozkłada elementy równomiernie w poziomie */
+    align-items: center; /* Wyrównuje elementy w pionie */
+    height: 100vh; /* Wysokość kontenera na całym ekranie */
+}
+
+/* Styl dla elementów (boxów) */
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #4CAF50;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* Responsywność - zmiana układu na mniejszych ekranach */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Ustawia elementy w pionie dla mniejszych ekranów */
+        align-items: flex-start; /* Wyrównuje elementy do lewej */
+    }
+
+    .box {
+        width: 80%; /* Boxy zajmują 80% szerokości kontenera */
+        margin-bottom: 20px; /* Odstępy między elementami */
+    }
+}
+
+@media (max-width: 480px) {
+    .box {
+        width: 100%; /* Boxy zajmują całą szerokość ekranu */
+        font-size: 14px; /* Zmniejszamy rozmiar tekstu na małych ekranach */
+    }
+}
